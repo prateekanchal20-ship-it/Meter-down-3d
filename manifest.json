@@ -1,0 +1,10 @@
+{
+  "name": "Meter Down! 3D",
+  "short_name": "MeterDown3D",
+  "description": "3D endless highway runner with sculpted vehicles, 4 changing biomes, 3 lifelines, Word Hunt, and Police Chase events.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#120d1f",
+  "theme_color": "#120d1f"
+}
